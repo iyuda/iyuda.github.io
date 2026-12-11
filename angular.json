@@ -18,7 +18,10 @@
           "builder": "@angular-devkit/build-angular:application",
           "options": {
             "baseHref": "/iyuda-portfolio/",
-            "outputPath": "docs",
+            "outputPath": {
+              "base": "docs",
+              "browser": "."
+            },
             "index": "src/index.html",
             "browser": "src/main.ts",
             "polyfills": [
@@ -30,6 +33,11 @@
               {
                 "glob": "**/*",
                 "input": "public"
+              },
+              {
+                "glob": "**/*",
+                "input": "src/assets",
+                "output": "/assets"
               }
             ],
             "styles": [
@@ -44,7 +52,7 @@
           },
           "configurations": {
             "production": {
-              "baseHref": "/iyuda-portfolio/",
+              "baseHref": "/",
               "budgets": [
                 {
                   "type": "initial",

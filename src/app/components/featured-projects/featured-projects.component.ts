@@ -10,6 +10,22 @@ import { CommonModule } from '@angular/common';
 })
 export class FeaturedProjectsComponent {
   projects = [
+        {
+      title: 'Community Resource Platform (.NET 10 / Angular)',
+      tech: 'C#, .NET 10, ASP.NET Core Web API, Angular, TypeScript, SQL Server, EF Core, Docker, Azure',
+      description: 'Developed a full-stack web application that helps users discover community resources and organizations offering local assistance.',
+      features: [
+        'Built REST APIs for organization and resource management',
+        'Implemented search, filtering, pagination, and CRUD operations',
+        'Designed a layered backend architecture',
+        'Integrated NYC Open Data for public assistance information',
+        'Implemented automated backend and frontend tests',
+        'Configured GitHub Actions CI and deployed to Azure Container Apps'
+      ],
+      impact: 'Demonstrates end-to-end full-stack development, cloud deployment, and automated testing.',
+      link: 'https://github.com/iyuda/community-resource-platform',
+      demoLink: 'https://community-resource-ui.proudbeach-6642613d.canadaeast.azurecontainerapps.io'
+    },
     {
       title: 'ItorahAdmin (Blazor Web Application)',
       tech: 'Blazor Server, .NET Core, Syncfusion, SQL Server',

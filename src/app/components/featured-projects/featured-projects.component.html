@@ -8,6 +8,13 @@
             <li *ngFor="let feature of project.features">{{ feature }}</li>
         </ul>
         <a [href]="project.link" target="_blank" rel="noopener">🔗 GitHub</a>
+
+        <a *ngIf="project.demoLink"
+        [href]="project.demoLink"
+        target="_blank"
+        rel="noopener">
+        🚀 Live Demo
+        </a>
         <p><strong>Impact:</strong> {{ project.impact }}</p>
     </div>
 </section>
